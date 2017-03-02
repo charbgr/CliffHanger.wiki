@@ -1,4 +1,4 @@
 Welcome to the CliffHanger wiki!
 
-
-* Code Style
+### Pages
+* [Code Style](https://github.com/charbgr/cliffhanger/wiki/Code-Style)
